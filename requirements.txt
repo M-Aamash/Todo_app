@@ -1,0 +1,11 @@
+# Python package requirements for Todo Application
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Spec-Kit Plus (specification framework)
+spec-Kit>=1.0.0  # Note: This is a placeholder - actual package may vary
+
+# Other potential dependencies
+# (none required for basic functionality)
